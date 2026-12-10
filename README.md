@@ -10,7 +10,7 @@ Graduated with a First, built software for businesses and somehow ended up readi
 
 - **[Time-Tracker](https://github.com/HafidIdrissi/Time-Tracker/pull/399)** — Made CSV and JSON exports significantly less memory-hungry. Probably my favourite open-source contribution so far.
 
-- **[Cross Sitet Scripting Detector](https://github.com/sak3y/XSS-Detector)** — Spent my dissertation trying to see if machine learning could outperform existing vulnerability detection methods. The results were more interesting than a simple yes or no.
+- **[Cross-Site-Scripting Detector](https://github.com/sak3y/XSS-Detector)** — Spent my dissertation trying to see if machine learning could outperform existing vulnerability detection methods. The results were more interesting than a simple yes or no.
 
 - **Jurisprudence** — What happens when you give an LLM access to UK legislation instead of letting it guess? A little experiment with Python, RAG and legal documents.
 
