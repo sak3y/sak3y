@@ -1,22 +1,28 @@
-### Hey there 👋
+# Hey, I'm Sheikh 👋
 
-I'm Sheikh, a **First Class CS graduate** and former freelance software developer.
+Computer Science graduate, former freelance developer and someone who spends an unreasonable amount of time trying to figure out why things don't work.
 
-I work primarily with **Python, JavaScript, React, Node.js and PostgreSQL**, building web applications and exploring machine learning and AI engineering.
+Graduated with a First, built software for businesses and somehow ended up reading UK legislation for a side project.
 
-### 🔨 What I've worked on
+### Things I've built (and occasionally broken)
 
-- **[Sigma Classes](https://www.sigmaclasses.co.uk)** – A live GCSE tutoring platform I develop and maintain across the frontend, backend and hosting. My work includes Stripe payment integration, debugging production issues and working directly with the founders.
-- **[XSS Detector](https://github.com/sak3y/XSS-Detector)** – My final-year research project, using Python, scikit-learn and TF-IDF to identify potential XSS vulnerabilities in AI-generated JavaScript. Achieved an F1 score of **0.91**, compared with **0.72** for a rule-based baseline.
-- **UK Legislation RAG Assistant** – A Python application that retrieves relevant sections of UK legislation using LangChain, Chroma and embeddings, then uses an LLM to answer queries with retrieved context.
-- **[Time-Tracker](https://github.com/HafidIdrissi/Time-Tracker/pull/371)** – Contributed a merged Python fix improving timeline tooltip precision, alongside regression tests.
+- **[Sigma Classes](https://www.sigmaclasses.co.uk)** — Helped build up a GCSE tutoring platform. Everything from course browsing and payments to figuring out why something worked locally but not in production.
 
-### 🚀 What I'm working on
+- **[Time-Tracker](https://github.com/HafidIdrissi/Time-Tracker/pull/399)** — Made CSV and JSON exports significantly less memory-hungry. Probably my favourite open-source contribution so far.
 
-I'm continuing to develop my skills in **software engineering, Python and AI**, with a focus on understanding how systems work, testing my code and contributing to real-world projects.
+- **[Cross Sitet Scripting Detector](https://github.com/sak3y/XSS-Detector)** — Spent my dissertation trying to see if machine learning could outperform existing vulnerability detection methods. The results were more interesting than a simple yes or no.
 
-### 🏆 A few highlights
+- **Jurisprudence** — What happens when you give an LLM access to UK legislation instead of letting it guess? A little experiment with Python, RAG and legal documents.
 
-- **3rd place**, MThree Canary Wharf Hackathon (2025), as part of a four-person team
-- **Top 3% on [NeetCode](https://neetcode.io/user/ScarletAlakazam937)**
-- Paid freelance experience developing and maintaining applications for businesses
+### A few side quests
+
+- 🧩 Top 2% on [NeetCode](https://neetcode.io/user/ScarletAlakazam937)
+- 💼 On the lookout for opportunities in tech
+
+### My usual toolkit
+
+`Python` `TypeScript` `JavaScript` `React` `Node.js` `PostgreSQL` `Git`
+
+Always curious about what else I could build with them.
+
+[LinkedIn](https://www.linkedin.com/in/sheikh-r-ahmed/) · [Email](mailto:sheikh36ahmed@gmail.com)
